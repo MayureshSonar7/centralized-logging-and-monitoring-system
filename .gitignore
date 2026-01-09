@@ -1,0 +1,36 @@
+# Node modules (VERY IMPORTANT)
+**/node_modules/
+
+# ELK build folders
+elasticsearch-*/
+kibana-*/
+logstash-*/
+grafana-*/
+prometheus-*/
+
+# Logs
+logs/
+*.log
+
+# Data
+data/
+
+# Elasticsearch
+elasticsearch-*/logs/
+elasticsearch-*/data/
+
+# Kibana
+kibana-*/data/
+
+# Logstash
+logstash-*/data/
+
+# Prometheus
+prometheus-*/data/
+
+# Grafana
+grafana-*/data/
+
+# OS files
+.DS_Store
+Thumbs.db
